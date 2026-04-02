@@ -1,0 +1,4 @@
+[gerrit]
+host=gerrit-local
+port=29418
+project=gerrit_test
